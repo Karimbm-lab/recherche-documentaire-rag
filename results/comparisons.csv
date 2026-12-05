@@ -1,0 +1,11 @@
+A,B,what changes,B - A,IC95,significant
+A,B,dense instead of BM25,-0.039,[-0.081 ; +0.003],False
+B,C,reranker effect,0.092,[+0.059 ; +0.123],True
+A,H,add the dense model to BM25,0.028,[-0.001 ; +0.056],False
+B,H,add BM25 to the dense model,0.068,[+0.043 ; +0.093],True
+C,HR,first stage: dense alone -> hybrid,0.016,[+0.003 ; +0.030],True
+A,C,BM25 vs dense + reranker,0.053,[+0.021 ; +0.086],True
+H,D,best text first stage vs page images,0.032,[+0.002 ; +0.062],True
+HR,D,best text pipeline vs page images,-0.009,[-0.036 ; +0.018],False
+HR,F,add ColQwen to HR,0.028,[+0.012 ; +0.045],True
+D,F,add HR to ColQwen,0.037,[+0.021 ; +0.053],True

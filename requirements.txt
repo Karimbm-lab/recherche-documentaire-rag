@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+datasets
+bm25s
+PyStemmer
+sentence-transformers
+colpali-engine
+torch

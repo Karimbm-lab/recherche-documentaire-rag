@@ -1,0 +1,8 @@
+pipeline,GPU,median latency (ms),p95 (ms),top 10 identical to evaluated run
+A · BM25,NVIDIA L4,0.6,0.7,100%
+B · BGE-M3 dense,NVIDIA L4,20.8,21.4,99%
+C · BGE-M3 dense + reranker,NVIDIA L4,1338.8,1821.7,100%
+H · Hybrid BM25 + BGE-M3 (RRF),NVIDIA L4,21.5,22.3,100%
+HR · Hybrid + reranker,NVIDIA L4,1399.3,1881.4,100%
+D · ColQwen2.5 (page image),NVIDIA L4,111.2,114.6,95%
+F · Fusion HR + ColQwen (RRF),NVIDIA L4,1519.6,2009.5,97%

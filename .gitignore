@@ -1,0 +1,12 @@
+# Embeddings, caches and recomputed rankings (produced by the notebook)
+work/
+
+# Python / Jupyter
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env

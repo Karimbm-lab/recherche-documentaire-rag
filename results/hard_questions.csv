@@ -1,0 +1,12 @@
+qid,question,types,content,relevant pages,rank BM25,rank HR,rank D,rank F
+8,En quoi les systèmes électriques métropolitains et d'outre-mer diffèrent-ils concernant le,compare-contrast,Text,1,59,,18,40
+9,Est-ce que l'augmentation des prix de l'énergie en France a conduit à un transfert massif ,boolean,Text,1,11,15.0,15,14
+39,Quels sont les principaux facteurs qui influencent la précision des données sur la consomm,open-ended,Text,2,17,33.0,13,16
+44,Quelles sont les raisons derrière la baisse de la consommation finale d'énergie en France ,open-ended,Text,2,5,13.0,43,25
+64,comparaison rôle énergies renouvelables et nucléaire dans mix électrique 2050,"compare-contrast, open-ended","Table, Text",3,15,19.0,41,24
+73,Quels sont les différences environnementales entre l'utilisation de la biomasse agricole e,"compare-contrast, open-ended","Infographic, Mixed, Text",29,7,16.0,12,19
+74,Décrire en quoi les diverses filières énergétiques montrent une synergie dans le cadre du ,open-ended,Text,1,29,12.0,11,4
+76,Lister les défis techniques identifiés dans la mise en œuvre de l'article 179 et leurs imp,enumerative,Text,1,9,15.0,43,26
+121,"Quelles sont les préoccupations liées à la disponibilité des terres rares, compte tenu de ",multi-hop,Text,1,12,14.0,23,16
+155,Analysez les risques environnementaux liés à une mobilisation accrue de la biomasse forest,open-ended,"Mixed, Table, Text",9,8,11.0,16,19
+216,Énumérez les principaux acteurs impliqués dans la collecte et l’utilisation des données én,"enumerative, extractive",Text,1,23,13.0,38,24
